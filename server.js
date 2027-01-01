@@ -10,6 +10,8 @@ const url = require('url');
 var http = require('http');
 var fs = require('fs');
 
+const port = process.env.PORT
+
 http.createServer(function (req, res) {
     const parsed = url.parse(req.url, true);
     var filepath = parsed.pathname;
@@ -25,4 +27,4 @@ http.createServer(function (req, res) {
         res.end('')
     }
 
-}).listen(6767);
+}).listen(port);
