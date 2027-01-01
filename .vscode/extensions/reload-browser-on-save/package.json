@@ -1,0 +1,34 @@
+{
+  "name": "reload-browser-on-save",
+  "displayName": "Reload Browser on Save",
+  "description": "Reloads the visible integrated browser pane when a file is saved.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "private": true,
+  "engines": { "vscode": "^1.89.0" },
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "configuration": {
+      "title": "Reload Browser on Save",
+      "properties": {
+        "reloadBrowserOnSave.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Reload the visible integrated browser when a file is saved."
+        },
+        "reloadBrowserOnSave.delay": {
+          "type": "number",
+          "default": 150,
+          "minimum": 0,
+          "description": "Milliseconds to wait after the last save. Raise this if a build step has to finish first."
+        },
+        "reloadBrowserOnSave.includeAutoSave": {
+          "type": "boolean",
+          "default": false,
+          "description": "Also reload after delayed auto saves. Focus moves briefly to the browser, which can interrupt typing."
+        }
+      }
+    }
+  }
+}

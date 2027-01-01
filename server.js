@@ -10,7 +10,7 @@ const url = require('url');
 var http = require('http');
 var fs = require('fs');
 
-const port = process.env.PORT
+const port = process.env.PORT ?? 6767
 
 http.createServer(function (req, res) {
     const parsed = url.parse(req.url, true);
