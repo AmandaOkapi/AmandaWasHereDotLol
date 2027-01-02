@@ -304,7 +304,7 @@ function loadGamePoints() {
       const list = raw[key];
       if (!Array.isArray(list)) continue;
       // turn plain objects back into Point instances
-      gamePoints[key] = list.map(p => new Point(p.x, p.y, p.worth, p.numChar, p.isOn));
+      gamePoints[key] = list.map(p => new Point(p.x, p.y, p.worth, p.numChar, p.timeStamp, p.isOn));
     }
   } catch (e) {
     // corrupted data: ignore it and start fresh
