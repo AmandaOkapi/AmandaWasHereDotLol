@@ -55,7 +55,7 @@ const worths = {
   3: 525,    // gold
   4: 400,  // silver
   //
-  6: 200,   // bronze
+  6: 10,   // bronze
   7: 1,  // grey
 };
 
